@@ -1,0 +1,28 @@
+h1, h2, h3{
+    color: purple;
+}
+
+.red{
+    color: red;
+}
+
+section > p {
+    color: blue;
+    size: 16px;
+}
+
+img{
+    width: 25%;
+}
+
+ul{
+    list-style-type: square;
+}
+
+.preparo{
+    border: 2px dashed purple;
+    padding: 8px;
+    
+}
+
+/*Subtitulos/*

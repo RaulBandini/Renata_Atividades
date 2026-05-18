@@ -4,23 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bloons TD 6 - Macacos Mágicos</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
     <header>
         <h1>Bloons TD 6: Os Macacos Mágicos</h1>
         <nav>
-            <p>Navegação rápida:</p>
+            <p class="nav-label">Navegação rápida:</p>
             <ul>
-                <li><a href="#sobre">Sobre o jogo</a></li>
-                <li><a href="#macacos">Os Macacos Mágicos</a></li>
-                <li><a href="#dicas">Dicas de uso</a></li>
+                <li><a href="sobre.html">Sobre o jogo</a></li>
+                <li><a href="macacos.html">Os Macacos Mágicos</a></li>
+                <li><a href="dicas.html">Dicas de uso</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
-
         <section id="sobre">
             <h2>Sobre Bloons TD 6</h2>
             <p>
@@ -36,7 +37,7 @@
             </p>
             <p>
                 Para saber mais sobre o jogo, acesse o site oficial:
-                <a href="https://ninjakiwi.com/Games/Tower-Defense/Bloons-TD-6.html" target="_blank">
+                <a class="link-externo" href="https://ninjakiwi.com/Games/Tower-Defense/Bloons-TD-6.html" target="_blank">
                     Site oficial da Ninja Kiwi
                 </a>
             </p>
@@ -50,7 +51,7 @@
                 categoria são o Ninja, o Mágico e o Alquimista.
             </p>
 
-            <article>
+            <article class="card">
                 <h3>Macaco Ninja</h3>
                 <img src="ninja.jpg" alt="Macaco Ninja do Bloons TD 6">
                 <p>
@@ -61,7 +62,7 @@
                 </p>
             </article>
 
-            <article>
+            <article class="card">
                 <h3>Macaco Mágico</h3>
                 <img src="magico.jpg" alt="Macaco Mágico do Bloons TD 6">
                 <p>
@@ -72,7 +73,7 @@
                 </p>
             </article>
 
-            <article>
+            <article class="card">
                 <h3>Macaco Alquimista</h3>
                 <img src="alquimista.jpg" alt="Macaco Alquimista do Bloons TD 6">
                 <p>
@@ -88,14 +89,14 @@
             <h2>Dicas de Uso</h2>
 
             <h3>Ordem recomendada para adquirir os macacos mágicos</h3>
-            <ol>
+            <ol class="lista-ordenada">
                 <li>Macaco Ninja — barato e eficiente nas rodadas iniciais</li>
                 <li>Macaco Alquimista — compre cedo para aproveitar o suporte de buff</li>
                 <li>Macaco Mágico — mais caro, mas devastador nas rodadas avançadas</li>
             </ol>
 
             <h3>Pontos fortes de cada macaco</h3>
-            <ul>
+            <ul class="lista-pontos">
                 <li>Ninja: detecta bloons camuflados e possui alta taxa de ataque</li>
                 <li>Mágico: causa dano em área e tem upgrades com alto impacto visual</li>
                 <li>Alquimista: o buff de ataque que ele dá é um dos melhores do jogo</li>
@@ -103,6 +104,10 @@
         </section>
 
     </main>
+
+    <footer>
+        <p>&copy; 2025 — Bloons TD 6 Fan Page. Desenvolvido para fins educacionais.</p>
+    </footer>
 
 </body>
 </html>
