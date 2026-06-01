@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 2px solid #333;
+    padding: 12px 16px;
+    text-align: center;
+}
+
+th {
+    background-color: rgb(238, 143, 0);
+    color: white;
+    font-weight: bold;
+}
+
+td:first-child {
+    background-color: rgb(238, 143, 0);
+    color: white;
+    font-weight: bold;
+}
+
+td {
+    background-color: #fff8f0;
+    color: #333;
+}
+
+td:first-child {
+    background-color: rgb(238, 143, 0);
+}
