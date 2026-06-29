@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio — Projetos</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <header class="cabecalho">
+    <div class="cabecalho-interno">
+
+      <a href="index.html" class="logo">&#60;<span>RB</span>/&#62;</a>
+
+      <ul class="menu-lista">
+        <li><a href="index.html">🏠 Início</a></li>
+        <li><a href="projetos.html">💻 Projetos</a></li>
+        <li><a href="experiencia.html">💼 Experiência</a></li>
+      </ul>
+
+      <button class="botao-menu" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+  </header>
+  <main class="pagina">
+
+    <div class="secao">
+      <h2 class="secao-titulo">Meus Projetos</h2>
+      <p style="color: #666; margin-bottom: 1.5rem;">
+        Filtre pelos projetos por tecnologia clicando nos botões abaixo.
+      </p>
+
+      <div class="barra-filtros">
+        <button class="botao-filtro ativo" data-filtro="todos">Todos</button>
+        <button class="botao-filtro" data-filtro="html">HTML</button>
+        <button class="botao-filtro" data-filtro="javascript">JavaScript</button>
+        <button class="botao-filtro" data-filtro="python">Python</button>
+        <button class="botao-filtro" data-filtro="css">CSS</button>
+      </div>
+
+      <div class="grade-projetos">
+
+        <article class="cartao-projeto">
+          <div class="icone">🌐</div>
+          <h3>API Com interface de cadastro</h3>
+          <p style="text-align: justify;">
+            Nesse projeto eu utilizei HTML, CSS e JavaScript para criar uma interface de cadastro de usuários que se comunica com uma API.
+            O objetivo é permitir que os usuários possam se registrar e visualizar seus dados de forma interativa.
+          </p>
+          <div class="lista-tags">
+            <span class="etiqueta">🌐 HTML</span>
+            <span class="etiqueta">🎨 CSS</span>
+            <span class="etiqueta">⚡ JavaScript</span>
+          </div>
+          <div class="links-projeto">
+            <a href="https://github.com/BandiniRaul/odappTeste.git" target="_blank">🐙 Código</a>
+          </div>
+        </article>
+
+          <article class="cartao-projeto">
+          <div class="icone">🐍</div>
+          <h3>Calculadora IEE 754</h3>
+          <p style="text-align: justify;">
+            Projeto de uma calculadora que converte números decimais em binários e vice-versa, utilizando a representação de ponto flutuante IEE 754.
+          </p>
+          <div class="lista-tags">
+            <span class="etiqueta">Python</span>
+          </div>
+          <div class="links-projeto">
+            <a href="https://github.com/RaulBandini/Trabalho-IEEE-754.git" target="_blank">🐙 Código</a>
+          </div>
+        </article>
+
+        <article class="cartao-projeto">
+          <div class="icone">⚡</div>
+          <h3>API para gerenciamento de livros</h3>
+          <p style="text-align: justify;">
+            API REST completa para gerenciamento de livros com autenticação de JWT, relacionamentos e queries avançadas.
+          </p>
+          <div class="lista-tags">
+            <span class="etiqueta">JavaScript</span>
+          </div>
+          <div class="links-projeto">
+            <a href="https://github.com/RaulBandini/trabalho_tiago.git" target="_blank">🐙 Código</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="rodape">
+    <p>Feito por <a href="index.html">Raul Bandini</a> · 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
